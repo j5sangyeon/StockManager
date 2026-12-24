@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-23 12:56:22",
+  "updated_at": "2026-12-24 04:22:49",
   "prices": {
     "000660": {
-      "current_price": 1187000,
+      "current_price": 1178000,
       "all_time_high": 2987000,
       "all_time_high_date": "2026-06-25",
-      "ratio": 39.74
+      "ratio": 39.44
     },
     "028260": {
-      "current_price": 321000,
+      "current_price": 320000,
       "all_time_high": 565000,
       "all_time_high_date": "2026-06-04",
-      "ratio": 56.81
+      "ratio": 56.64
     },
     "064350": {
-      "current_price": 73400,
+      "current_price": 73700,
       "all_time_high": 282000,
       "all_time_high_date": "2026-04-30",
-      "ratio": 26.03
+      "ratio": 26.13
     },
     "079550": {
-      "current_price": 438500,
+      "current_price": 430500,
       "all_time_high": 1118000,
       "all_time_high_date": "2026-04-22",
-      "ratio": 39.22
+      "ratio": 38.51
     },
     "140860": {
-      "current_price": 166700,
+      "current_price": 162800,
       "all_time_high": 350500,
       "all_time_high_date": "2026-05-12",
-      "ratio": 47.56
+      "ratio": 46.45
     },
     "469160": {
-      "current_price": 18735,
+      "current_price": 18845,
       "all_time_high": 36610,
       "all_time_high_date": "2026-06-19",
-      "ratio": 51.17
+      "ratio": 51.48
     },
     "449450": {
       "current_price": 36530,
@@ -44,22 +44,22 @@
       "ratio": 41.5
     },
     "411060": {
-      "current_price": 21610,
+      "current_price": 21875,
       "all_time_high": 37890,
       "all_time_high_date": "2026-01-29",
-      "ratio": 57.03
+      "ratio": 57.73
     },
     "005930": {
-      "current_price": 182300,
+      "current_price": 183600,
       "all_time_high": 374500,
       "all_time_high_date": "2026-06-19",
-      "ratio": 48.68
+      "ratio": 49.03
     },
     "161510": {
-      "current_price": 21955,
+      "current_price": 22100,
       "all_time_high": 29252,
       "all_time_high_date": "2026-02-23",
-      "ratio": 75.05
+      "ratio": 75.55
     }
   }
 }
