@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-29 05:27:12",
+  "updated_at": "2026-12-29 14:19:33",
   "prices": {
     "000660": {
-      "current_price": 1162000,
+      "current_price": 1156000,
       "all_time_high": 2987000,
       "all_time_high_date": "2026-06-25",
-      "ratio": 38.9
+      "ratio": 38.7
     },
     "028260": {
-      "current_price": 308000,
+      "current_price": 310500,
       "all_time_high": 565000,
       "all_time_high_date": "2026-06-04",
-      "ratio": 54.51
+      "ratio": 54.96
     },
     "064350": {
-      "current_price": 75700,
+      "current_price": 75300,
       "all_time_high": 282000,
       "all_time_high_date": "2026-04-30",
-      "ratio": 26.84
+      "ratio": 26.7
     },
     "079550": {
-      "current_price": 456750,
+      "current_price": 453500,
       "all_time_high": 1118000,
       "all_time_high_date": "2026-04-22",
-      "ratio": 40.85
+      "ratio": 40.56
     },
     "140860": {
-      "current_price": 169900,
+      "current_price": 169600,
       "all_time_high": 350500,
       "all_time_high_date": "2026-05-12",
-      "ratio": 48.47
+      "ratio": 48.39
     },
     "469160": {
-      "current_price": 18525,
+      "current_price": 18610,
       "all_time_high": 35928,
       "all_time_high_date": "2026-06-19",
-      "ratio": 51.56
+      "ratio": 51.8
     },
     "449450": {
-      "current_price": 38300,
+      "current_price": 38150,
       "all_time_high": 88030,
       "all_time_high_date": "2026-03-04",
-      "ratio": 43.51
+      "ratio": 43.34
     },
     "411060": {
-      "current_price": 21595,
+      "current_price": 21645,
       "all_time_high": 37890,
       "all_time_high_date": "2026-01-29",
-      "ratio": 56.99
+      "ratio": 57.13
     },
     "005930": {
-      "current_price": 180650,
+      "current_price": 180400,
       "all_time_high": 374500,
       "all_time_high_date": "2026-06-19",
-      "ratio": 48.24
+      "ratio": 48.17
     },
     "161510": {
-      "current_price": 21785,
+      "current_price": 21900,
       "all_time_high": 29117,
       "all_time_high_date": "2026-02-23",
-      "ratio": 74.82
+      "ratio": 75.21
     }
   }
 }
