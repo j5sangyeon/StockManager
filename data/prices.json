@@ -1,41 +1,11 @@
 {
-  "updated_at": "2026-12-30 13:29:27",
+  "updated_at": "2026-12-31 04:37:56",
   "prices": {
-    "000660": {
-      "current_price": 1129000,
-      "all_time_high": 2987000,
-      "all_time_high_date": "2026-06-25",
-      "ratio": 37.8
-    },
-    "028260": {
-      "current_price": 298500,
-      "all_time_high": 565000,
-      "all_time_high_date": "2026-06-04",
-      "ratio": 52.83
-    },
-    "064350": {
-      "current_price": 74200,
-      "all_time_high": 282000,
-      "all_time_high_date": "2026-04-30",
-      "ratio": 26.31
-    },
-    "079550": {
-      "current_price": 457000,
-      "all_time_high": 1118000,
-      "all_time_high_date": "2026-04-22",
-      "ratio": 40.88
-    },
-    "140860": {
-      "current_price": 169100,
-      "all_time_high": 350500,
-      "all_time_high_date": "2026-05-12",
-      "ratio": 48.25
-    },
     "469160": {
       "current_price": 18645,
-      "all_time_high": 35928,
+      "all_time_high": 36610,
       "all_time_high_date": "2026-06-19",
-      "ratio": 51.9
+      "ratio": 50.93
     },
     "449450": {
       "current_price": 37750,
@@ -49,17 +19,11 @@
       "all_time_high_date": "2026-01-29",
       "ratio": 56.35
     },
-    "005930": {
-      "current_price": 176500,
-      "all_time_high": 374500,
-      "all_time_high_date": "2026-06-19",
-      "ratio": 47.13
-    },
     "161510": {
       "current_price": 21805,
-      "all_time_high": 29117,
+      "all_time_high": 30380,
       "all_time_high_date": "2026-02-23",
-      "ratio": 74.89
+      "ratio": 71.77
     }
   }
 }
